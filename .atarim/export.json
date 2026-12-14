@@ -1,0 +1,28 @@
+{
+    "website_uuid": "05435b0f-f5b7-453e-878a-0f844748f8a7",
+    "exported_at": "2026-12-14T17:09:46+00:00",
+    "files": {
+        ".github/workflows/atarim-pages.yml": "4543662be615183235389a678ac0c455e2de7a11",
+        ".gitignore": "bb4e25a296447e5d6182d37ac81363a58e4d523c",
+        "README.md": "63e0dd553aa42358c50a05a09925e2849bad75a8",
+        "astro.config.mjs": "2f81b3beb422580dc752ff1bb0b600ae904f36d6",
+        "package.json": "e2c17f517429ebafccd9e1eb5c53515ba266793e",
+        "src/data/website.json": "8d3a9fe6f3fa8551792b02ba65aedf3a5df4ce7b",
+        "src/layouts/Base.astro": "68d43bc21635034b2ee8b8a315af3c9d4745be10",
+        "src/lib/links.js": "ac96b8891c065a6d52ada5d53528138ff8f12cf8",
+        "src/lib/site.ts": "d2d77ea4a55d27a802277211a8e01bd49874fb31",
+        "src/pages/404.astro": "8f7b6246c61ed2ceabc4d83084f2f407ce8ba779",
+        "src/pages/[...slug].astro": "6d14fd5e492d0051a5ab040b65759a41a3cbf055",
+        "src/scripts/refresh.js": "45af783d127b53856cac859395dcc2ed3cde805c",
+        "static/assets/images/13c2e07d4b-1fe8dc5f-ebea-4b0b-8c2c-921c022799bb.jpg": "a1a6a57905ba8916be0364ea3bdd60e3c0f6d8d9",
+        "static/assets/images/300de3658b-0f08e008-3068-4085-9d1b-dfa979b776d6.jpg": "da6e1c930855a4e4fb0d8f24f5e429a68d6968e3",
+        "static/assets/images/3738406ecd-b36568ae-4870-4508-8853-64486ed115f5.jpg": "5ee30b5234f59fdc08970103a91facd776dc556a",
+        "static/assets/images/8cf23bb60a-5e90947b-a286-4514-8095-d8c9d62edbc6.jpg": "a2030412422ce5531cdd8ec507828e40669b4eca",
+        "static/assets/images/a9e6badf89-b8a073a8-91c9-4607-8ad6-950b1a67bfae.jpg": "f5338cbb69916bdd03fb84b311eecbedd10e4fae",
+        "static/assets/images/d1b9a460a4-a4bb2333-e61e-4678-9f2f-2a03caca9b53.jpg": "6b046e2f2c20ae29bdedcc0b2b988e7663dfe29b",
+        "static/assets/images/e0d979f3bc-7610d6e4-8501-4774-957c-903fc1bfeaa1.jpg": "e69ad21dce0ad0e733faf47d0a1a5e77f0e7ce8b",
+        "static/assets/images/eb45257705-afa8d8b1-90fc-44ff-b421-6afb3f356900.jpg": "c1db27fb8e96c3a5b37d88c99fe659b3b414a370",
+        "static/assets/site.css": "6b2849a99d74e14ebf4fdf083d0a200960b5b4b9",
+        "static/robots.txt": "e16b15f9876e3a5e3ef706acbbcd815bb7c6c44a"
+    }
+}
